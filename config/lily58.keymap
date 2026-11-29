@@ -121,16 +121,16 @@
 
         mac_layer {
             display-name = "Mac";
-            // |   |   |   |   |   |     |       |   |   |   |   |   |   |
-            // |   |   |   |   |   |     |       |   |   |   |   |   |   |
-            // |   |   |   |   |   |     |       |   |   |   |   |   |   |
-            // |   |   |   |   |   |     |   |   |   |   |   |   |   |   |
-            //             |   |   | GUI |   |   |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |                |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |                |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |                |   |   |   |
+            // |   |   |   |   |   |     |   |   |   |   |                |   |   |   |
+            //             |   |   | GUI |   |   |   |   | LG(LC(LS(N4))) |
             bindings = <
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans              &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans              &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans              &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans
                                         &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &kp LG(LC(LS(N4)))
             >;
 
