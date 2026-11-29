@@ -24,6 +24,17 @@
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 1>, <&to 5>;
         };
+
+        mac_ss: mac_ss {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <15>;
+            tap-ms = <30>;
+            bindings =
+                <&macro_press &kp LGUI &kp LCTRL &kp LSHFT>,
+                <&macro_tap &kp N4>,
+                <&macro_release &kp LGUI &kp LCTRL &kp LSHFT>;
+        };
     };
 
     keymap {
@@ -125,13 +136,13 @@
             // |   |   |   |   |   |     |       |   |   |                |   |   |   |
             // |   |   |   |   |   |     |       |   |   |                |   |   |   |
             // |   |   |   |   |   |     |   |   |   |   |                |   |   |   |
-            //             |   |   | GUI |   |   |   |   | LG(LC(LS(N4))) |
+            //             |   |   | GUI |   |   |   |   | MAC_SS |
             bindings = <
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans              &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans              &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans              &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans              &trans  &trans  &trans
-                                        &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &kp LG(LC(LS(N4)))
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                                        &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &mac_ss
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
