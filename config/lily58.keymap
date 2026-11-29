@@ -49,17 +49,17 @@
 
         lower_layer {
             display-name = "Lower";
-            // | BT BT_CLR_ALL | BT1  | BT2 | BT3  | BT4  | BT5   |       | STUDIO_UNLOCK |      |      |       |     |     |
-            // | F1            | F2   | F3  | F4   | F5   | F6    |       | F7            | F8   | UP   | F10   | F11 | F12 |
-            // | `             | EXCL | AT  | HASH | DLLR | PRCNT |       | CARET         | LEFT | DOWN | RIGHT | )   | ~   |
-            // |               |      |     |      |      |       |   |   |               | -    | +    | {     | }   | |   |
-            //                              |      |      |       |   |   |               |      |      |
+            // | BT BT_CLR_ALL | BT_LINUX | BT_MAC | BT3  | BT4  | BT5   |       | STUDIO_UNLOCK |      |      |       |     |     |
+            // | F1            | F2       | F3     | F4   | F5   | F6    |       | F7            | F8   | UP   | F10   | F11 | F12 |
+            // | `             | EXCL     | AT     | HASH | DLLR | PRCNT |       | CARET         | LEFT | DOWN | RIGHT | )   | ~   |
+            // |               |          |        |      |      |       |   |   |               | -    | +    | {     | }   | |   |
+            //                                     |      |      |       |   |   |               |      |      |
             bindings = <
-                &bt BT_CLR_ALL  &bt_linux     &bt_mac       &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                  &studio_unlock  &trans     &trans    &trans     &trans    &trans
-                &kp F1          &kp F2        &kp F3        &kp F4        &kp F5        &kp F6                        &kp F7          &kp F8     &kp UP    &kp F10    &kp F11   &kp F12
-                &kp GRAVE       &kp EXCL      &kp AT        &kp HASH      &kp DLLR      &kp PRCNT                     &kp CARET       &kp LEFT   &kp DOWN  &kp RIGHT  &kp RPAR  &kp TILDE
-                &trans          &trans        &trans        &trans        &trans        &trans        &trans  &trans  &trans          &kp MINUS  &kp PLUS  &kp LBRC   &kp RBRC  &kp PIPE
-                                                            &trans        &trans        &trans        &trans  &trans  &trans          &trans     &trans
+                &bt BT_CLR_ALL  &bt_linux  &bt_mac  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                  &studio_unlock  &trans     &trans    &trans     &trans    &trans
+                &kp F1          &kp F2     &kp F3   &kp F4        &kp F5        &kp F6                        &kp F7          &kp F8     &kp UP    &kp F10    &kp F11   &kp F12
+                &kp GRAVE       &kp EXCL   &kp AT   &kp HASH      &kp DLLR      &kp PRCNT                     &kp CARET       &kp LEFT   &kp DOWN  &kp RIGHT  &kp RPAR  &kp TILDE
+                &trans          &trans     &trans   &trans        &trans        &trans        &trans  &trans  &trans          &kp MINUS  &kp PLUS  &kp LBRC   &kp RBRC  &kp PIPE
+                                                    &trans        &trans        &trans        &trans  &trans  &trans          &trans     &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -121,12 +121,17 @@
 
         mac_layer {
             display-name = "Mac";
+            // |   |   |   |   |   |     |       |   |   |   |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |   |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |   |   |   |   |
+            // |   |   |   |   |   |     |   |   |   |   |   |   |   |   |
+            //             |   |   | GUI |   |   |   |   |   |
             bindings = <
-                &trans  &trans  &trans  &trans  &trans    &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                        &trans  &trans    &kp LGUI  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                                        &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
