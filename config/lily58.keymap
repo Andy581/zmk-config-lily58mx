@@ -30,10 +30,7 @@
             #binding-cells = <0>;
             wait-ms = <15>;
             tap-ms = <30>;
-            bindings =
-                <&macro_press &kp LGUI &kp LCTRL &kp LSHFT>,
-                <&macro_tap &kp N4>,
-                <&macro_release &kp LGUI &kp LCTRL &kp LSHFT>;
+            bindings = <&macro_press>, <&kp LGUI>, <&kp LCTRL>, <&kp LSHFT>, <&macro_tap>, <&kp N4>, <&macro_release>, <&kp LGUI>, <&kp LCTRL>, <&kp LSHFT>;
         };
     };
 
@@ -132,16 +129,16 @@
 
         mac_layer {
             display-name = "Mac";
-            // |   |   |   |   |   |     |       |   |   |                |   |   |   |
-            // |   |   |   |   |   |     |       |   |   |                |   |   |   |
-            // |   |   |   |   |   |     |       |   |   |                |   |   |   |
-            // |   |   |   |   |   |     |   |   |   |   |                |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |        |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |        |   |   |   |
+            // |   |   |   |   |   |     |       |   |   |        |   |   |   |
+            // |   |   |   |   |   |     |   |   |   |   |        |   |   |   |
             //             |   |   | GUI |   |   |   |   | MAC_SS |
             bindings = <
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans
                                         &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &mac_ss
             >;
 
