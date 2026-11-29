@@ -131,7 +131,7 @@
                 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
                 &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
                 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                        &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &trans
+                                        &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &kp LG(LC(LS(N4)))
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
