@@ -53,13 +53,13 @@
             // | TAB   | Q | W | E     | R   | T    |                             | Y    | U     | I             | O | P    | -     |
             // | DEL   | A | S | D     | F   | G    |                             | H    | J     | K             | L | ;    | '     |
             // | SHIFT | Z | X | C     | V   | B    | [   | ]                     | N    | M     | ,             | . | FSLH | SHIFT |
-            //                 | Lower | ALT | CTRL | SPC | SPACE_ENTER ENTER SPC | BSPC | Raise | LG(LS(PSCRN)) |
+            //                 | Raise | ALT | CTRL | SPC | SPACE_ENTER ENTER SPC | BSPC | Lower | LG(LS(PSCRN)) |
             bindings = <
                 &kp ESC    &kp N1  &kp N2  &kp N3  &kp N4    &kp N5                                        &kp N6    &kp N7  &kp N8             &kp N9   &kp N0    &kp GRAVE
                 &kp TAB    &kp Q   &kp W   &kp E   &kp R     &kp T                                         &kp Y     &kp U   &kp I              &kp O    &kp P     &kp MINUS
                 &kp DEL    &kp A   &kp S   &kp D   &kp F     &kp G                                         &kp H     &kp J   &kp K              &kp L    &kp SEMI  &kp SQT
                 &kp LSHFT  &kp Z   &kp X   &kp C   &kp V     &kp B      &kp LBKT   &kp RBKT                &kp N     &kp M   &kp COMMA          &kp DOT  &kp FSLH  &kp RSHFT
-                                           &mo 1   &kp LALT  &kp LCTRL  &kp SPACE  &space_enter RET SPACE  &kp BSPC  &mo 2   &kp LG(LS(PSCRN))
+                                           &mo 2   &kp LALT  &kp LCTRL  &kp SPACE  &space_enter RET SPACE  &kp BSPC  &mo 1   &kp LG(LS(PSCRN))
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
