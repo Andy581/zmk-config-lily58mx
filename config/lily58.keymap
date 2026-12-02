@@ -141,13 +141,13 @@
             display-name = "Mac";
             // |   |   |   |   |   |     |       |   |   |        |   |   |   |
             // |   |   |   |   |   |     |       |   |   |        |   |   |   |
-            // |   |   |   |   |   |     |       |   |   |        |   |   |   |
-            // |   |   |   |   |   |     |   |   |   |   |        |   |   |   |
-            //             |   |   | GUI |   |   |   |   | MAC_SS |
+            // |               |   |   |     |   |   |       |   |   |        |   |   |   |
+            // |               |   |   |     |   |   |   |   |   |   |        |   |   |   |
+            //                         |     |   |   |   |   |   |   | MAC_SS |
             bindings = <
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
+                &trans         &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
+                &trans         &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
+                &mt LCTRL DEL  &trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans   &trans  &trans  &trans
                 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans
                                         &trans  &trans  &kp LGUI  &trans  &trans  &trans  &trans  &mac_ss
             >;
